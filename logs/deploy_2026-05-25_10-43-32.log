@@ -1,0 +1,3 @@
+[10:43:32] Katalog deploy/staging gotowy
+'src/app.sh' -> 'deploy/staging/app.sh'
+./deploy.sh: line 22: cp-: command not found

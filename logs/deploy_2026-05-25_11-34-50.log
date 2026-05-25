@@ -1,0 +1,12 @@
+[11:34:50] === Deploy v1.0.0 do: staging ===
+[11:34:50] Katalog deploy/staging gotowy
+[11:34:50] Kopiuje pliki aplikacji...
+'src/app.sh' -> 'deploy/staging/app.sh'
+'config/app.conf' -> 'deploy/staging/app.conf'
+[11:34:50] Ustawiam uprawnienia...
+[11:34:50] Uprawnienia ustawione: app.sh=755, app.conf=644
+[11:34:50] Manifest zapisany
+[11:34:50] Weryfikuje deploy...
+[11:34:50] 	OK: app.sh
+[11:34:50] 	OK: app.conf
+[11:34:50] 	OK: MANIFEST.txt

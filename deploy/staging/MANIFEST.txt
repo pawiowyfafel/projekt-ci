@@ -1,0 +1,5 @@
+Deploy: 2026-05-25_11-34-50
+Wersja: 1.0.0
+Srodowisko: staging
+Uzytkownik: vboxuser
+Host: ubuntu
